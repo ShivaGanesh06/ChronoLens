@@ -1,0 +1,9 @@
+{
+  "name": "Chronoscope: The Truth Engine",
+  "description": "A temporal mapping engine that allows users to converse with historical moments and analyze modern parallel truths using AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
